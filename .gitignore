@@ -1,0 +1,9 @@
+# Binaries
+product-management-api
+*.exe
+*.out
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
